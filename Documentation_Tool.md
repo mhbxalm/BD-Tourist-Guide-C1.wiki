@@ -98,7 +98,8 @@ The screenshots below show the built Sphinx site. The home page links to the pro
 
 <div align="center">
 
-<img src="images/sphinx-home-page.png" alt="Screenshot of the Sphinx documentation home page showing the BD Tourist Guide project guide and navigation." width="640">
+<img width="1480" height="1750" alt="sphinx-home-page" src="https://github.com/user-attachments/assets/8ad49bb1-2168-43fb-94d1-500d6a20b5f0" />
+
 
 *Figure 6.1. Sphinx-generated home page for the BD Tourist Guide documentation.*
 
@@ -110,7 +111,7 @@ This API reference entry is generated from the source docstring shown in Section
 
 <div align="center">
 
-<img src="images/sphinx-api-reference.png" alt="Screenshot of the Sphinx Python API reference showing the booking expiry service and formatted parameter and return descriptions." width="640">
+<img width="1480" height="1550" alt="sphinx-api-reference" src="https://github.com/user-attachments/assets/b48d20b1-285a-4f89-8199-f6ab3bd8dee9" />
 
 *Figure 6.2. Autodoc output for `expire_pending_booking_requests`.*
 
